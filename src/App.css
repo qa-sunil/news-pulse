@@ -1,0 +1,300 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+}
+
+.app {
+  width: 100%;
+}
+
+/* HEADER */
+
+.header {
+  background-color: white;
+  padding: 20px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo h1 {
+  margin: 0;
+  color: #c62828;
+  font-size: 32px;
+}
+
+.logo h1 span {
+  color: #222;
+}
+
+.logo p {
+  margin: 5px 0 0;
+  color: #666;
+  font-size: 13px;
+}
+
+.language {
+  display: flex;
+  gap: 10px;
+}
+
+.language button {
+  padding: 8px 15px;
+  border: 1px solid #c62828;
+  background: white;
+  color: #c62828;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.language button:first-child {
+  background: #c62828;
+  color: white;
+}
+
+/* NAVIGATION */
+
+.navigation {
+  background-color: #222;
+  padding: 15px 5%;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.navigation a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.navigation a:hover {
+  color: #ff5252;
+}
+
+/* BREAKING NEWS */
+
+.breaking-news {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: #c62828;
+  color: white;
+  padding: 12px 5%;
+}
+
+.breaking-news strong {
+  background-color: white;
+  color: #c62828;
+  padding: 7px 10px;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+/* COMMON SECTIONS */
+
+.featured-section,
+.latest-news {
+  padding: 25px 5%;
+}
+
+.featured-section > h2,
+.section-heading h2 {
+  font-size: 23px;
+  margin-top: 0;
+  border-bottom: 2px solid #c62828;
+  padding-bottom: 12px;
+}
+
+/* FEATURED NEWS */
+
+.featured-card {
+  display: flex;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.featured-card img {
+  width: 50%;
+  height: 330px;
+  object-fit: cover;
+}
+
+.featured-content {
+  padding: 30px;
+  align-self: center;
+}
+
+.category-label {
+  background-color: #c62828;
+  color: white;
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.featured-content h2 {
+  font-size: 27px;
+  line-height: 1.4;
+}
+
+.featured-content p {
+  color: #666;
+  line-height: 1.7;
+}
+
+.featured-content a,
+.news-card a {
+  color: #c62828;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* LATEST NEWS */
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-heading a {
+  color: #c62828;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.news-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.news-card {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+}
+
+.news-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.news-content {
+  padding: 18px;
+}
+
+.news-content small {
+  color: #c62828;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.news-content h3 {
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.news-content p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.news-card a {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* FOOTER */
+
+.footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  margin-top: 30px;
+}
+
+.footer h2 {
+  color: #ff5252;
+}
+
+.footer p {
+  font-size: 13px;
+  color: #ccc;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .news-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .featured-card img {
+    height: 280px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .navigation {
+    justify-content: flex-start;
+    gap: 15px;
+  }
+
+  .breaking-news {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .featured-card {
+    flex-direction: column;
+  }
+
+  .featured-card img {
+    width: 100%;
+    height: 200px;
+  }
+
+  .featured-content {
+    padding: 20px;
+  }
+
+  .featured-content h2 {
+    font-size: 21px;
+  }
+
+  .news-container {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading h2 {
+    font-size: 19px;
+  }
+}
